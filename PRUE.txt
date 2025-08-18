@@ -1,1 +1,1 @@
-Bienvenidos, estamos usando Git
+Bienvenidos, estamos usando git
